@@ -22,9 +22,9 @@ const TOPICS = [
   },
   {
     tag: 'Refinance',
-    title: 'Refinance basics: when it makes sense (and when it doesn't)',
+    title: "Refinance basics: when it makes sense (and when it doesn't)",
     outline: [
-      'Lower rate isn't the only win-payment, term, and total cost matter.',
+      "Lower rate isn't the only win-payment, term, and total cost matter.",
       'Run a break-even: how long until savings cover closing costs?',
       'Consider term changes (30→15, or 30→20) to build equity faster.',
       'Keep your goals simple: lower payment, pay off faster, or access cash.'
@@ -65,7 +65,7 @@ const TOPICS = [
     title: 'Can you \u201Cskip\u201D a mortgage payment with a refinance?',
     outline: [
       'Sometimes you can close before the next payment is due and create short-term cash flow.',
-      'It's not free money-interest accrues and costs roll into the loan.',
+      "It's not free money-interest accrues and costs roll into the loan.",
       'Use it strategically (buffer savings, planned expenses), not as a habit.',
       'Always request a clear payoff + closing timeline explanation.'
     ]
@@ -82,7 +82,7 @@ const TOPICS = [
   },
   {
     tag: 'FHA',
-    title: 'FHA loans: who they're for and why they can be powerful',
+    title: "FHA loans: who they're for and why they can be powerful",
     outline: [
       'FHA is designed to expand access-lower down payment, flexible guidelines.',
       'Mortgage insurance matters: know the costs and how long it lasts.',
@@ -107,7 +107,7 @@ const TOPICS = [
       'Often no down payment required and competitive pricing.',
       'No monthly mortgage insurance (in many cases) is a big long-term win.',
       'Eligibility and entitlement can be confusing-get clarity early.',
-      'If you're a veteran, ask specifically for VA comparisons.'
+      "If you're a veteran, ask specifically for VA comparisons."
     ]
   }
 ];
@@ -154,13 +154,14 @@ function htmlEscape(s) {
     .replace(/'/g, '&#39;');
 }
 
-function renderPost({ title, dateLabel, author, bodyHtml }) {
+function renderPost({ title, dateLabel, author, bodyHtml, url }) {
   return `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${htmlEscape(title)} - FreeRatesUpdate.com</title>
+  <link rel="canonical" href="https://freeratesupdate.com${htmlEscape(url)}" />
   <meta name="description" content="${htmlEscape(title)}" />
   <meta name="theme-color" content="#eef6ff" />
   <style>
@@ -235,9 +236,9 @@ function renderPost({ title, dateLabel, author, bodyHtml }) {
 function buildBody(topic) {
   const bullets = topic.outline.map(x => `<li>${htmlEscape(x)}</li>`).join('');
   return `
-    <p>${htmlEscape('Here's a quick, plain-English breakdown.')} </p>
+    <p>${htmlEscape("Here's a quick, plain-English breakdown.")} </p>
     <ul>${bullets}</ul>
-    <p>${htmlEscape('If you want, request information and we'll help you compare your next best step.')}</p>
+    <p>${htmlEscape("If you want, request information and we'll help you compare your next best step.")}</p>
   `;
 }
 
@@ -290,7 +291,7 @@ function main() {
   }).format(new Date());
 
   const bodyHtml = buildBody(topic);
-  const html = renderPost({ title: topic.title, dateLabel, author: AUTHOR, bodyHtml });
+  const html = renderPost({ title: topic.title, dateLabel, author: AUTHOR, bodyHtml, url });
 
   const outPath = path.join('blog', 'posts', filename);
   fs.writeFileSync(outPath, html);
@@ -312,6 +313,9 @@ function main() {
   state.lastPostedDate = now.ymd;
   state.nextTopicIndex = (state.nextTopicIndex + 1) % TOPICS.length;
   fs.writeFileSync(statePath, JSON.stringify(state, null, 2));
+
+  // Keep canonical tags and the sitemap synchronized with every generated post.
+  require('./build-seo').buildSeo();
 
   console.log('Wrote post:', outPath);
 }
