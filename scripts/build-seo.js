@@ -65,7 +65,11 @@ function buildSitemap(files) {
   const priorDates = existingLastmods();
   const refreshAll = process.env.SEO_REFRESH_ALL === '1';
   const today = chicagoDate();
-  const sitemapFiles = files.filter((filePath) => path.basename(filePath) !== 'thank-you.html');
+  const sitemapFiles = files.filter((filePath) => {
+    if (path.basename(filePath) === 'thank-you.html') return false;
+    const html = fs.readFileSync(filePath, 'utf8');
+    return !/<meta\s+[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html);
+  });
   const entries = sitemapFiles.map((filePath) => {
     const loc = canonicalUrl(filePath);
     const relative = path.relative(ROOT, filePath).replace(/\\/g, '/');

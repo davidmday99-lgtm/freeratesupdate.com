@@ -1,346 +1,39 @@
 {
-    "posts":  [
-                  {
-                      "date":  "July 1, 2026",
-                      "title":  "ARM vs fixed-rate mortgages: which is right for you?",
-                      "url":  "/blog/posts/2026-07-01-arm-vs-fixed-rate-mortgages.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 30, 2026",
-                      "title":  "Mortgage insurance explained: PMI, FHA MIP, VA funding fees",
-                      "url":  "/blog/posts/2026-06-30-pmi-mortgage-insurance-explained.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 29, 2026",
-                      "title":  "Down payment assistance programs: free money for homebuyers",
-                      "url":  "/blog/posts/2026-06-29-down-payment-assistance-programs.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 28, 2026",
-                      "title":  "Rate lock strategies: timing your mortgage rate lock",
-                      "url":  "/blog/posts/2026-06-28-rate-lock-strategies.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 27, 2026",
-                      "title":  "Closing costs negotiation: what you can and can't haggle",
-                      "url":  "/blog/posts/2026-06-27-closing-costs-negotiation.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 26, 2026",
-                      "title":  "Boost your credit score: 6 strategies for better mortgage rates",
-                      "url":  "/blog/posts/2026-06-26-credit-score-improvement-tips.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 25, 2026",
-                      "title":  "VA vs FHA loans: which is right for you?",
-                      "url":  "/blog/posts/2026-06-25-va-fha-loans-comparison.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 24, 2026",
-                      "title":  "Refinancing strategies: when (and why) it pays off",
-                      "url":  "/blog/posts/2026-06-24-refinancing-strategies-when-it-pays.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 23, 2026",
-                      "title":  "First-time homebuyer essentials: don't skip these steps",
-                      "url":  "/blog/posts/2026-06-23-first-time-homebuyer-essentials.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 22, 2026",
-                      "title":  "Mortgage rate trends: what June's market tells us",
-                      "url":  "/blog/posts/2026-06-22-mortgage-rate-trends-june-2026.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 18, 2026",
-                      "title":  "Cash-out refinance strategies: when it makes sense and how to use it wisely",
-                      "url":  "/blog/posts/2026-06-18-cash-out-refinance-strategies.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 19, 2026",
-                      "title":  "Self-employed mortgage tips and documentation",
-                      "url":  "/blog/posts/2026-06-19-self-employed-mortgage-tips-and-documentation.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 18, 2026",
-                      "title":  "Mortgage preapproval vs prequalification: what's the difference",
-                      "url":  "/blog/posts/2026-06-18-mortgage-preapproval-vs-prequalification.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 17, 2026",
-                      "title":  "Investment property financing: what lenders require",
-                      "url":  "/blog/posts/2026-06-17-investment-property-financing-what-lenders-require.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 16, 2026",
-                      "title":  "Closing timeline: what to expect each week",
-                      "url":  "/blog/posts/2026-06-16-closing-timeline-what-to-expect-each-week.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 15, 2026",
-                      "title":  "Mortgage insurance explained: PMI vs MIP",
-                      "url":  "/blog/posts/2026-06-15-mortgage-insurance-pmi-mip-explained.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 14, 2026",
-                      "title":  "FHA loan limits 2026: what buyers need to know",
-                      "url":  "/blog/posts/2026-06-14-fha-loan-limits-2026-what-buyers-need-to-know.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 13, 2026",
-                      "title":  "Home equity strategies: building and using your equity",
-                      "url":  "/blog/posts/2026-06-13-home-equity-strategies-building-and-using-your-equity.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 12, 2026",
-                      "title":  "Down payment assistance programs explained",
-                      "url":  "/blog/posts/2026-06-12-down-payment-assistance-programs-explained.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 11, 2026",
-                      "title":  "VA loans: benefits and qualification requirements",
-                      "url":  "/blog/posts/2026-06-11-va-loans-benefits-and-qualification-requirements.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 10, 2026",
-                      "title":  "Refinancing strategies: when rates drop",
-                      "url":  "/blog/posts/2026-06-10-refinancing-strategies-when-rates-drop.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 9, 2026",
-                      "title":  "First-time homebuyer: mortgage mistakes to avoid",
-                      "url":  "/blog/posts/2026-06-09-first-time-homebuyer-mortgage-mistakes-to-avoid.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 8, 2026",
-                      "title":  "Rate trends: what June interest rates reveal",
-                      "url":  "/blog/posts/2026-06-08-rate-trends-what-june-interest-rates-reveal.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 7, 2026",
-                      "title":  "Summer home buying strategies: what to know in June",
-                      "url":  "/blog/posts/2026-06-07-summer-home-buying-strategies-what-to-know-in-june.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 6, 2026",
-                      "title":  "FHA, VA, USDA, and conventional loans: how they compare",
-                      "url":  "/blog/posts/2026-06-06-fha-va-usda-conventional-loans-comparison.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 5, 2026",
-                      "title":  "Jumbo loans explained: financing high-value homes",
-                      "url":  "/blog/posts/2026-06-05-jumbo-loans-explained-financing-high-value-homes.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 4, 2026",
-                      "title":  "Understanding mortgage points: when to buy down your rate",
-                      "url":  "/blog/posts/2026-06-04-understanding-mortgage-points-when-to-buy-down-your-rate.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 3, 2026",
-                      "title":  "FHA vs conventional loans: which is right for you",
-                      "url":  "/blog/posts/2026-06-03-fha-vs-conventional-loans-which-is-right-for-you.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 3, 2026",
-                      "title":  "Mortgage approval contingencies explained",
-                      "url":  "/blog/posts/2026-06-03-mortgage-approval-contingencies-explained.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 2, 2026",
-                      "title":  "Mortgage rate lock timing strategy",
-                      "url":  "/blog/posts/2026-06-02-mortgage-rate-lock-timing-strategy.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "June 1, 2026",
-                      "title":  "Credit score improvement for better mortgage rates",
-                      "url":  "/blog/posts/2026-06-01-credit-score-improvement-for-better-mortgage-rates.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "May 26, 2026",
-                      "title":  "Closing costs explained",
-                      "url":  "/blog/posts/2026-05-26-closing-costs-explained.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "May 24, 2026",
-                      "title":  "Home appraisal process and tips",
-                      "url":  "/blog/posts/2026-05-24-home-appraisal-process-and-tips.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "May 23, 2026",
-                      "title":  "Refinancing strategies: when it makes sense",
-                      "url":  "/blog/posts/2026-05-23-refinancing-strategies-when-it-makes-sense.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "date":  "Friday, May 22, 2026",
-                      "title":  "Buying a home: what matters most in your mortgage options",
-                      "url":  "/blog/posts/2026-05-22-buying-a-home-what-matters-most-in-your-mortgage-options.html",
-                      "author":  "Michael Miller"
-                  },
-                  {
-                      "title":  "Mortgage pre-approval: what it is and why you need it",
-                      "date":  "May 21, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-21-mortgage-pre-approval-what-it-is-and-why-you-need-it.html"
-                  },
-                  {
-                      "title":  "Down Payment Assistance Programs: What You Need to Know",
-                      "date":  "May 20, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-20-down-payment-assistance-programs-what-you-need-to-know.html"
-                  },
-                  {
-                      "title":  "How to lock your rate at the right time",
-                      "date":  "May 19, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-19-how-to-lock-your-rate-at-the-right-time.html"
-                  },
-                  {
-                      "title":  "ARM vs fixed-rate mortgages: which is right for you",
-                      "date":  "May 17, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-17-arm-vs-fixed-rate-mortgages-which-is-right-for-you.html"
-                  },
-                  {
-                      "title":  "First-time homebuyer tips, programs, and down payment help",
-                      "date":  "May 9, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-09-first-time-homebuyer-tips-programs-and-down-payment-help.html"
-                  },
-                  {
-                      "title":  "Escrow and PMI explained",
-                      "date":  "May 5, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-05-escrow-and-pmi-explained.html"
-                  },
-                  {
-                      "title":  "Debt-to-income ratio and qualification tips",
-                      "date":  "May 4, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-04-debt-to-income-ratio-and-qualification-tips.html"
-                  },
-                  {
-                      "title":  "Mortgage rate trends: what they mean for buyers",
-                      "date":  "May 3, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-03-mortgage-rate-trends-what-they-mean-for-buyers.html"
-                  },
-                  {
-                      "title":  "USDA loans: 100% financing for rural and suburban buyers",
-                      "date":  "May 2, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-02-usda-loans-100-percent-financing-for-rural-and-suburban-buyers.html"
-                  },
-                  {
-                      "title":  "FHA loans: who they're for and why they can be powerful",
-                      "date":  "May 1, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-05-01-fha-loans-who-theyre-for-and-why-they-can-be-powerful.html"
-                  },
-                  {
-                      "title":  "Appraisal waivers: what they are and when you might qualify",
-                      "date":  "April 30, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-30-appraisal-waivers-what-they-are-and-when-you-might-qualify.html"
-                  },
-                  {
-                      "title":  "Understanding Your Loan Estimate: A Section-by-Section Guide",
-                      "date":  "April 29, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-29-understanding-your-loan-estimate.html"
-                  },
-                  {
-                      "title":  "Shortening your mortgage term without \"feeling\" the full payment jump",
-                      "date":  "April 28, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-28-shortening-your-mortgage-term-without-feeling-the-full-payment-jump.html"
-                  },
-                  {
-                      "title":  "Blended rates: a smarter way to look at your total debt cost",
-                      "date":  "April 27, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-27-blended-rates-a-smarter-way-to-look-at-your-total-debt-cost.html"
-                  },
-                  {
-                      "title":  "Cash-out refinance: benefits, risks, and the \"right\" reasons to use it",
-                      "date":  "April 26, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-26-cash-out-refinance-benefits-risks-and-the-right-reasons-to-use-it.html"
-                  },
-                  {
-                      "title":  "Refinance basics: when it makes sense (and when it doesn't)",
-                      "date":  "April 25, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-25-refinance-basics-when-it-makes-sense-and-when-it-doesnt.html"
-                  },
-                  {
-                      "title":  "Buying a home: what matters most in your mortgage options",
-                      "date":  "April 24, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-24-buying-a-home-what-matters-most-in-your-mortgage-options.html"
-                  },
-                  {
-                      "title":  "VA loans for veterans: major benefits many buyers overlook",
-                      "date":  "April 23, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-23-va-loans-for-veterans-major-benefits-many-buyers-overlook.html"
-                  },
-                  {
-                      "title":  "Credit scores as low as 500: what to know before you start",
-                      "date":  "April 22, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-22-credit-scores-as-low-as-500-what-to-know-before-you-start.html"
-                  },
-                  {
-                      "title":  "FHA loans: who they're for and why they can be powerful",
-                      "date":  "April 21, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-21-fha-loans-who-theyre-for-and-why-they-can-be-powerful.html"
-                  },
-                  {
-                      "title":  "Appraisal waivers: what they are and when you might qualify",
-                      "date":  "April 20, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-20-appraisal-waivers-what-they-are-and-when-you-might-qualify.html"
-                  },
-                  {
-                      "title":  "Can you \"skip\" a mortgage payment with a refinance?",
-                      "date":  "April 19, 2026",
-                      "author":  "Michael Miller",
-                      "url":  "/blog/posts/2026-04-19-can-you-skip-a-mortgage-payment-with-a-refinance.html"
-                  }
-              ]
+  "posts": [
+    {
+      "title": "Home Equity Loan and HELOC: Key Differences",
+      "date": "Reviewed August 26, 2026",
+      "url": "/blog/posts/2026-06-21-home-equity-line-of-credit-vs-home-equity-loan.html"
+    },
+    {
+      "title": "Official Sources for Common Mortgage Program Types",
+      "date": "Reviewed August 26, 2026",
+      "url": "/blog/posts/2026-06-06-fha-va-usda-conventional-loans-comparison.html"
+    },
+    {
+      "title": "Mortgage Closing Costs: What to Compare",
+      "date": "Reviewed August 26, 2026",
+      "url": "/blog/posts/2026-05-26-closing-costs-explained.html"
+    },
+    {
+      "title": "Refinancing: Compare the Costs With Your Goal",
+      "date": "Reviewed August 26, 2026",
+      "url": "/blog/posts/2026-05-23-refinancing-strategies-when-it-makes-sense.html"
+    },
+    {
+      "title": "Fixed-Rate and Adjustable-Rate Mortgages",
+      "date": "Reviewed August 26, 2026",
+      "url": "/blog/posts/2026-05-17-arm-vs-fixed-rate-mortgages-which-is-right-for-you.html"
+    },
+    {
+      "title": "Mortgage Rate Context: Survey Averages vs. Personal Offers",
+      "date": "Reviewed August 26, 2026",
+      "url": "/blog/posts/2026-05-03-mortgage-rate-trends-what-they-mean-for-buyers.html"
+    },
+    {
+      "title": "Understanding Your Loan Estimate",
+      "date": "Reviewed August 26, 2026",
+      "url": "/blog/posts/2026-04-29-understanding-your-loan-estimate.html"
+    }
+  ]
 }

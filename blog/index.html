@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mortgage Blog — FreeRatesUpdate.com</title>
+  <title>Mortgage Resource Center — FreeRatesUpdate.com</title>
   <link rel="canonical" href="https://freeratesupdate.com/blog/" />
-  <meta name="description" content="Short, practical posts about purchase loans, refinances, home equity, and smarter mortgage decisions." />
+  <meta name="description" content="Source-backed mortgage education using current CFPB, Freddie Mac, HUD, VA, USDA, and FHFA resources." />
   <meta name="theme-color" content="#0b1a3b" />
   <style>
     :root {
@@ -225,31 +225,30 @@
         <img class="nav-logo" src="/assets/logo.png" alt="FreeRatesUpdate.com">
       </a>
       <div class="nav-links">
-        <a href="/#benefits">Benefits</a>
-        <a href="/#calculator">Calculate</a>
-        <a href="/#lenders">Lenders</a>
-        <a href="/#testimonials">Reviews</a>
-        <a href="/blog/">Blog</a>
-        <a href="/#quote" class="active">Get Options</a>
+        <a href="/#benefits">Before You Submit</a>
+        <a href="/#quote">Request Information</a>
+        <a href="/#compare">Compare Offers</a>
+        <a href="/mortgage-rates.html">Rate Sources</a>
+        <a href="/blog/" class="active">Resources</a>
       </div>
     </div>
   </nav>
 
   <div class="hero">
-    <div class="hero-label">📰 Mortgage Education</div>
-    <h1>Smarter mortgage decisions<br>start here</h1>
-    <p>Plain-English guides on purchase loans, refinances, home equity, rates, and everything in between.</p>
-    <a class="hero-cta" href="/#quote">See your rate options →</a>
+    <div class="hero-label">📰 Source-Backed Mortgage Education</div>
+    <h1>Start with reliable sources</h1>
+    <p>Seven focused guides built around current CFPB, Freddie Mac, HUD, VA, USDA, and FHFA resources. No live-rate, approval, or savings claims.</p>
+    <a class="hero-cta" href="/mortgage-rates.html">Review rate sources →</a>
   </div>
 
   <main class="main">
     <div class="filters">
-      <div class="chip active">All posts</div>
-      <div class="chip">Buying</div>
+      <div class="chip active">All guides</div>
+      <div class="chip">Loan Estimates</div>
+      <div class="chip">Rate Context</div>
+      <div class="chip">Loan Types</div>
       <div class="chip">Refinancing</div>
       <div class="chip">Home Equity</div>
-      <div class="chip">Rates</div>
-      <div class="chip">First-Time Buyers</div>
     </div>
 
     <div id="featured-slot"></div>
@@ -285,9 +284,9 @@
         featEl.innerHTML = `
           <a class="featured" href="${feat.url}">
             <div>
-              <div class="feat-badge">✦ Latest post</div>
+              <div class="feat-badge">✦ Source-backed guide</div>
               <h2>${feat.title}</h2>
-              <div class="feat-meta">${feat.date} · ${feat.author}</div>
+              <div class="feat-meta">${feat.date}</div>
             </div>
             <div class="feat-arrow">→</div>
           </a>
@@ -296,11 +295,12 @@
         // Tag assignment based on title keywords
         function getTag(title) {
           const t = title.toLowerCase();
-          if (t.includes('refinanc') || t.includes('cash-out') || t.includes('rate-and-term') || t.includes('streamline')) return 'Refinancing';
-          if (t.includes('heloc') || t.includes('home equity') || t.includes('reverse mortgage')) return 'Home Equity';
-          if (t.includes('first-time') || t.includes('fha') || t.includes('down payment') || t.includes('usda') || t.includes('va loan')) return 'Buying';
-          if (t.includes('rate') || t.includes('apr') || t.includes('points') || t.includes('lock')) return 'Rates';
-          return 'Mortgage Tips';
+          if (t.includes('refinanc')) return 'Refinancing';
+          if (t.includes('heloc') || t.includes('home equity')) return 'Home Equity';
+          if (t.includes('program')) return 'Loan Types';
+          if (t.includes('rate') || t.includes('arm')) return 'Rate Context';
+          if (t.includes('closing')) return 'Closing Costs';
+          return 'Loan Estimates';
         }
 
         // Remaining posts as cards

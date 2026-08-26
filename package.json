@@ -4,6 +4,8 @@
   "description": "Daily mortgage rate blog posts",
   "scripts": {
     "generate": "node scripts/generate-blog-post.js",
-    "seo:build": "node scripts/build-seo.js"
+    "seo:build": "node scripts/build-seo.js",
+    "content:repair": "node scripts/repair-blog-archive.js",
+    "content:audit": "node scripts/audit-blog-content.js"
   }
 }
